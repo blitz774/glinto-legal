@@ -18,10 +18,11 @@
 </head>
 <body>
 <h1>Glinto Privacy Policy</h1>
-<p class="meta">Effective date: September 24, 2026</p>
+<p class="meta">Effective date: December 27, 2026</p>
 
 <p>Glinto is a trading-card portfolio tracker operated by Bilal Afzal ("we",
-"us"). This policy covers the Glinto iOS app and the website glintoapp.com, and
+"us"). This policy covers the Glinto apps for iPhone and
+Android and the website glintoapp.com, and
 explains what data they handle and how. The short version: we store the
 collection data you create, we don't run ads, and we don't sell or share your
 data with anyone.</p>
@@ -48,43 +49,55 @@ data with anyone.</p>
 </ul>
 
 <h2>Crash reports</h2>
-<p>If the app crashes or hits an error, it sends a report to Sentry, our
+<p>If the iPhone app crashes or hits an error, it sends a report to Sentry, our
 error-monitoring provider: the app version, device model, iOS version, and a
 technical trace of what failed. A small sample of sessions (about 1 in 10) also
 sends performance timings, such as how long a screen or request took. These
 reports contain no account details or collection data and are not linked to
-you. We use them only to find and fix bugs.</p>
+you. We use them only to find and fix bugs.
+The Android app does not send these reports.</p>
 
 <h2>Camera</h2>
 <p>The card scanner uses your camera to read a card's name and number.
 <strong>All recognition happens on your device.</strong> Photos are never
 uploaded, stored, or shared — they are discarded immediately after the text is
 read.</p>
+<p>On Android, the text is read by Google's ML Kit, which runs on your phone. ML
+Kit sends Google information about how it is working: your device model and
+Android version, the app version, an identifier for that installation, and
+performance and error data. It does not send Google your photos or the text it reads.</p>
 
 <h2>Notifications</h2>
-<p>If you turn on price alerts, we store an Apple push notification token for your
-device so we can tell you when a card on your watchlist hits your target price.
+<p>On iPhone, if you turn on price alerts, we store an Apple push notification
+token for your device so we can tell you when a card on your watchlist hits your target price.
 The token identifies the device, not you, and is used only to deliver those
 alerts. Turning notifications off in iOS Settings stops them, and deleting your
-account removes the token. We never send marketing notifications.</p>
+account removes the token. On Android, the app checks your alerts itself and
+stores no token. We never send marketing notifications.</p>
 
 <h2>What we don't do</h2>
 <ul>
   <li>No advertising, and no advertising SDKs.</li>
-  <li>No third-party analytics or tracking SDKs. The only third-party SDKs in
-      the app are Supabase (our database) and Sentry (crash reports, above).</li>
+  <li>We don't track you across apps or websites. The third-party services
+      in the apps are Supabase (our database), Sentry (crash reports on iPhone,
+      above), and Google Play billing and ML Kit on Android.</li>
   <li>No selling, renting, or sharing of your personal data.</li>
   <li>No collection of your location, contacts, or photos.</li>
 </ul>
 
 <h2>Purchases</h2>
 <p>Glinto Pro subscriptions are sold and processed by Apple through the App
-Store. We never see your payment details. So that our servers know your account
+Store or by Google through Google Play. We never see your payment details. So that our servers know your account
 has Pro, the app sends us Apple's signed record of your subscription: which plan,
 when it started and when it renews or ends, and Apple's transaction number. We
 check Apple's signature and store that record with your account. Apple also
 tells us directly when a subscription renews, ends or is refunded, and we update
 the same record. It is deleted with your account.</p>
+<p>On Android, the app sends us Google Play's purchase token and the plan you
+bought. We check it with Google and store the token, the plan, and when it
+renews or ends, with your account. Google also tells us when a
+subscription renews, ends or is refunded. That record is deleted with your
+account too.</p>
 
 <h2>Links to TCGplayer and eBay</h2>
 <p>Glinto links to TCGplayer and eBay so you can buy a card or look it up. Some
@@ -112,7 +125,9 @@ tied to you.</p>
 <p>You can permanently delete your account and all associated data at any time
 in the app: <strong>Settings → Delete Account</strong>. Deletion is immediate
 and irreversible — your holdings, watchlist, history, and account record are
-removed from our servers.</p>
+removed from our servers. Backups are replaced daily, and a deleted account is
+gone from them after about a week. You can also <a href="delete-account.html">ask
+us to delete it</a> without the app.</p>
 
 <h2>Children</h2>
 <p>Glinto is not directed at children under 13, and we do not knowingly collect
